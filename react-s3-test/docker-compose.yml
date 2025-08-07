@@ -1,0 +1,11 @@
+# Docker Compose가 지원할 버전 설정 (3.7도 무난함)
+version: "3.8"
+
+#  여기서 컨테이너 서비스들을 정의할 수 있음
+services:
+  react-s3-experiment:
+    image: ghcr.io/${GITHUB_ACTOR}/react-s3-experiment:latest
+    container_name: react-s3-experiment-container
+    ports:
+      - "3000:80"
+    restart: always
